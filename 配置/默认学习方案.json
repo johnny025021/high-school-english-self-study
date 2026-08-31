@@ -1,0 +1,17 @@
+{
+  "config_version": "1.1",
+  "default_view": "vocab",
+  "vocabulary": {
+    "direction": "chinese_to_english",
+    "scope": "new_wrong",
+    "order": "source",
+    "limit": 30,
+    "wrong_limit": 15
+  },
+  "grammar": {
+    "scope": "new_wrong",
+    "order": "source",
+    "limit": 20,
+    "mastered_after_consecutive_correct": 2
+  }
+}
